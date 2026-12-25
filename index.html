@@ -568,14 +568,51 @@
 
 /* Mobile */
 @media (max-width: 768px) {
-    .fee-card-wrapper {
-        position: relative;
-        width: 100%;
-        max-width: 350px;
-        margin: 0 auto;
+    .hero {
+        padding: 1rem 0.75rem;
     }
-}
-    </style>
+
+    .hero-layout {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 1rem;
+    }
+
+    .badge {
+        left: 0;
+        transform: none;
+        white-space: normal;
+        width: auto;
+        max-width: 100%;
+    }
+
+    .badge h1 {
+        font-size: 1rem;
+    }
+
+    .fee-card-wrapper {
+        width: 100%;
+        max-width: 320px;
+        margin: 0 auto;
+        padding: 0;
+    }
+
+    .fee-card-header {
+        padding: 10px 8px;
+    }
+
+    .fee-card-body {
+        padding: 12px;
+    }
+
+    .fee-row {
+        padding: 6px 0;
+    }
+
+    .fee-enroll {
+        margin-top: 10px;
+        padding: 9px;
+    }
+}    </style>
 
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-4XNW9KNYR0"></script>
     <script>
