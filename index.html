@@ -3,13 +3,14 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <meta name="description" content="8th 9th 10th tuition classes in Nagpur. Personal attention, concept clarity, exam preparation for school students.">
-<meta name="keywords" content="8th class tuition nagpur, 9th class tuition nagpur, 10th class tuition nagpur, school tuition classes,
-  Maths Trainer Nagpur, Science Faculty Nagpur, Mathematics Trainer Nagpur, Science Trainer Nagpur, English Trainer Nagpur, 
-      Science Visiting Faculty, Maths Visiting Faculty, Mathematics Faculty, State  Trainer Nagpur, State Board, CBSE, Maharashtra Board">
-<meta name="robots" content="index, follow">
-    <meta name="google-site-verification" content="8B_OQGPCOVulSCxwCeSovBwTcbxoo6PWXZygVJlPxds" />
+    <meta name="keywords" content="8th class tuition nagpur, 9th class tuition nagpur, 10th class tuition nagpur, school tuition classes, Maths Trainer Nagpur, Science Faculty Nagpur, Mathematics Trainer Nagpur, Science Trainer Nagpur, English Trainer Nagpur, Science Visiting Faculty, Maths Visiting Faculty, Mathematics Faculty, State Trainer Nagpur, State Board, CBSE, Maharashtra Board">
+    <meta name="robots" content="index, follow">
+    <meta name="google-site-verification" content="8B_OQGPCOVulSCxwCeSovBwTcbxoo6PWXZygVJlPxds">
+
     <title>8th 9th 10th Tuition Classes in Nagpur | School Tuition</title>
+
     <style>
         * {
             margin: 0;
@@ -57,10 +58,21 @@
             left: 0;
             right: 0;
             bottom: 0;
-            background: 
+            background:
                 radial-gradient(circle at 20% 80%, rgba(124, 58, 237, 0.15) 0%, transparent 50%),
                 radial-gradient(circle at 80% 20%, rgba(14, 165, 233, 0.15) 0%, transparent 50%);
             pointer-events: none;
+        }
+
+        .hero-layout {
+            width: 100%;
+            max-width: 1200px;
+            display: grid;
+            grid-template-columns: minmax(0, 1fr) 270px;
+            align-items: center;
+            gap: 2rem;
+            position: relative;
+            z-index: 2;
         }
 
         .hero-content {
@@ -280,7 +292,6 @@
             font-size: 1.2rem;
         }
 
-
         /* Contact Section */
         .contact-section {
             background: linear-gradient(135deg, var(--accent-purple) 0%, var(--accent-blue) 100%);
@@ -320,6 +331,11 @@
                 padding: 2rem 1rem;
             }
 
+            .hero-layout {
+                grid-template-columns: 1fr;
+                gap: 1.5rem;
+            }
+
             .hero h1 {
                 font-size: 2rem;
             }
@@ -331,6 +347,13 @@
             .content-section {
                 padding: 2rem 1rem;
             }
+
+            .fee-card-wrapper {
+                position: relative;
+                width: 100%;
+                max-width: 350px;
+                margin: 0 auto;
+            }
         }
 
         .placeholder {
@@ -341,17 +364,18 @@
             color: var(--accent-purple);
             font-weight: 600;
         }
+
         /* Testimonials */
         .testimonials {
             margin: 3rem 0;
         }
 
-            .testimonials h3 {
-                font-size: 1.8rem;
-                font-weight: 700;
-                text-align: center;
-                margin-bottom: 2rem;
-            }
+        .testimonials h3 {
+            font-size: 1.8rem;
+            font-weight: 700;
+            text-align: center;
+            margin-bottom: 2rem;
+        }
 
         .testimonial-grid {
             display: grid;
@@ -390,6 +414,7 @@
             color: var(--accent-blue);
             font-weight: 600;
         }
+
         .profile-image {
             width: 150px;
             height: 150px;
@@ -397,33 +422,252 @@
             overflow: hidden;
         }
 
-            .profile-image img {
-                width: 100%;
-                height: 100%;
-                object-fit: cover;
-            }
+        .profile-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
 
+       /* Fee Card */
+.fee-card-wrapper {
+    position: relative;
+    width: 270px;
+    margin: 0 auto;
+    z-index: 5;
+}
+
+/* Highlight Message */
+.fee-highlight {
+    background: linear-gradient(135deg, #1e293b 0%, #334155 100%);
+    color: #e2e8f0;
+    padding: 14px;
+    border: 1px solid #475569;
+    border-radius: 10px;
+    font-size: 13px;
+    font-weight: 700;
+    line-height: 1.5;
+    margin-bottom: 10px;
+    text-align: center;
+}
+
+.fee-highlight svg {
+    width: 18px;
+    height: 18px;
+    color: #38bdf8;
+    vertical-align: middle;
+    display: inline-block;
+}
+
+/* Main Fee Card */
+.fee-card {
+    background: #f8fafc;
+    border: 1px solid #cbd5e1;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+    overflow: hidden;
+}
+
+/* Card Header */
+.fee-card-header {
+    background: linear-gradient(135deg, #1e293b 0%, #334155 100%);
+    color: #ffffff;
+    padding: 16px 12px;
+    text-align: center;
+    border-bottom: 3px solid #7c3aed;
+}
+
+.fee-card-header h3 {
+    font-size: 18px;
+    margin-top: 6px;
+    color: #ffffff;
+}
+
+/* Card Body */
+.fee-card-body {
+    padding: 16px;
+}
+
+/* Class Tabs */
+.fee-tabs {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 5px;
+    margin-bottom: 16px;
+}
+
+.fee-tabs button {
+    border: 1px solid #cbd5e1;
+    border-radius: 7px;
+    padding: 9px 3px;
+    font-size: 12px;
+    font-weight: 700;
+    cursor: pointer;
+    background: #e2e8f0;
+    color: #334155;
+    transition: all 0.2s ease;
+}
+
+.fee-tabs button.active {
+    background: linear-gradient(135deg, #2563eb, #7c3aed);
+    color: #ffffff;
+    border-color: transparent;
+}
+
+.fee-tabs button:hover {
+    border-color: #7c3aed;
+}
+
+/* Fee Details */
+.fee-card-body h4 {
+    font-size: 14px;
+    margin-bottom: 8px;
+    color: #1e293b;
+}
+
+.fee-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 9px 0;
+    border-bottom: 1px solid #e2e8f0;
+    font-size: 13px;
+    color: #475569;
+}
+
+.fee-row strong {
+    color: #4338ca;
+    white-space: nowrap;
+}
+
+.fee-note {
+    font-size: 11px;
+    color: #64748b;
+    text-align: center;
+    margin-top: 12px;
+}
+
+/* Enroll Button */
+.fee-enroll {
+    display: block;
+    text-align: center;
+    margin-top: 14px;
+    padding: 11px;
+    background: linear-gradient(135deg, #16a34a, #15803d);
+    color: white;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 700;
+    text-decoration: none;
+    transition: all 0.2s ease;
+}
+
+.fee-enroll:hover {
+    background: #166534;
+    transform: translateY(-1px);
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+    .fee-card-wrapper {
+        position: relative;
+        width: 100%;
+        max-width: 350px;
+        margin: 0 auto;
+    }
+}
     </style>
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-4XNW9KNYR0"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-  gtag('config', 'G-4XNW9KNYR0');
-</script>
+
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-4XNW9KNYR0"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-4XNW9KNYR0');
+    </script>
 </head>
+
 <body>
+
     <!-- Hero Section -->
     <section class="hero">
-        <div class="hero-content">
-            <div class="badge"><h1>🎓 Darsh Education Academy</h1></div>
-            <h1>8th, 9th & 10th <span>Tuition Classes</span></h1>
-            <h1>State Board/CBSE</h1>
-            <p class="subtitle">
-                Helping students understand concepts clearly, practice regularly, and prepare confidently for their exams.
-            </p>
-            <button class="btn btn-primary" onclick="document.querySelector('.contact-section').scrollIntoView({behavior: 'smooth'})">Enroll Now</button>
-              <button class="btn btn-primary" onclick="window.location.href='https://darsh-learning-academy.bolt.host/'">View Details</button>
+        <div class="hero-layout">
+
+            <div class="hero-content">
+                <div class="badge"><h1>🎓 Darsh Education Academy</h1></div>
+                <h1>8th, 9th & 10th <span>Tuition Classes</span></h1>
+                <h1>State Board/CBSE</h1>
+                <p class="subtitle">
+                    Helping students understand concepts clearly, practice regularly, and prepare confidently for their exams.
+                </p>
+                <button class="btn btn-primary" onclick="document.querySelector('.contact-section').scrollIntoView({behavior: 'smooth'})">Enroll Now</button>
+                <button class="btn btn-primary" onclick="window.location.href='https://darsh-learning-academy.bolt.host/'">View Details</button>
+            </div>
+
+            <!-- Fee Structure Card -->
+            <div class="fee-card-wrapper">
+
+                <div class="fee-highlight" style="display: flex; flex-direction: column; align-items: center; text-align: center; gap: 4px;">
+                    <span>
+                        Enroll early to secure your seat in our 
+                        <strong style="color: #fbbf24; font-weight: 700; text-decoration: underline; text-underline-offset: 3px;">Live Online Classes</strong>
+                    </span>
+                    <span style="display: inline-flex; align-items: center; gap: 6px;">
+                        (8th–10th Standard)
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                             stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M12 5v14M5 12l7 7 7-7"/>
+                        </svg>
+                    </span>
+                </div>
+
+                <div class="fee-card">
+                    <div class="fee-card-header">
+                        <p style="font-size:12px;font-weight:600;">
+                            ADMISSIONS OPEN FOR SESSION <strong>2027–28</strong>
+                        </p>
+                        
+                        <h4 style="color: #fbbf24; text-decoration: underline; text-underline-offset: 3px;">Starting 18 Jan 2027</h4>
+                    </div>
+
+                    <div class="fee-card-body">
+
+                        <div class="fee-tabs">
+                            <button type="button" class="active" onclick="selectFeeClass('10th Standard', this)">10th</button>
+                            <button type="button" onclick="selectFeeClass('9th Standard', this)">9th</button>
+                            <button type="button" onclick="selectFeeClass('8th Standard', this)">8th</button>
+                        </div>
+
+                        <h4 id="fee-class-title" center;">10th Standard – Live Online</h4>
+
+                        <div id="fee-subjects">
+                            <div class="fee-row">
+                                <span>Mathematics</span>
+                                <strong id="math-fee">₹ 8000 / Year</strong>
+                            </div>
+                            <div class="fee-row">
+                                <span>Science</span>
+                                <strong id="science-fee">₹ 7000 / Year</strong>
+                            </div>
+                            <div class="fee-row">
+                                <span>English</span>
+                                <strong id="english-fee">₹ 5000 / Year</strong>
+                            </div>
+                            <div class="fee-row" style="font-weight: 700; border-bottom: none;">
+                                <span>All 3 Subjects</span>
+                                <strong id="all-subjects-fee" style="white-space: nowrap;">₹ 18000 / Year</strong>
+                            </div>
+                        </div>
+
+                        <p class="fee-note">Annual fees (individual or all 3 subjects) for Maharashtra State Board & CBSE.</p>
+                        <p class="fee-note" style="margin-top: 6px; font-weight: 600;">Payable in 2 or 3 easy installments.</p>
+
+                        <a href="https://darsh-learning-academy.bolt.host/booking"
+                           class="fee-enroll">Enroll Now →</a>
+
+                    </div>
+                </div>
+            </div>
+
         </div>
     </section>
 
@@ -432,14 +676,16 @@
         <div class="profile-card">
             <div class="profile-image"><img src="tejpal.jpg" alt="Tejsingh Palharya"></div>
             <h3><span class="placeholder">Tejsingh Palharya</span></h3>
-            <p><span class="placeholder">Qualification -  B.Sc., MCA, 20+ Years Professional Experience & 5+ Years Teaching Experience</span></p>
+            <p><span class="placeholder">Qualification - B.Sc., MCA, 20+ Years Professional Experience & 5+ Years Teaching Experience</span></p>
             <p style="font-size: 0.95rem; line-height: 1.6;">
                 <span class="placeholder">Focused on helping students understand concepts clearly through simple explanations, regular practice, and personal attention. Provides guidance to students of Different Classes with a focus on strong fundamentals and exam preparation.</span>
             </p>
         </div>
     </div>
+
     <div class="content-section">
-        <!-- Classes Overview -->
+
+        <!-- Subjects We Teach -->
         <div class="section-header">
             <h2 style="color: var(--accent-blue);">Subjects We Teach</h2>
             <p>Focused tuition for Mathematics, Science & English for 8th, 9th & 10th standard students in Nagpur.</p>
@@ -459,9 +705,10 @@
                 <p>Improve grammar, reading, writing, and comprehension skills. Regular practice with focused guidance helps students prepare effectively for school and board exams.</p>
             </div>
         </div>
+
         <!-- Main Content -->
         <div class="content-section">
-            <!-- Classes Overview -->
+
             <div class="section-header">
                 <h2>Tuition Classes for School Students</h2>
                 <p>Comprehensive coaching for 8th, 9th & 10th standard students in Nagpur</p>
@@ -481,91 +728,145 @@
                     <p>Board exam preparation with intensive coaching. Focus on all important chapters and exam patterns.</p>
                 </div>
             </div>
-            </div>
-            <!-- Why Choose Section -->
-            <div class="why-choose">
-                <h3>Our Approach to Tuition Classes</h3>
-                <ul class="features-list">
-                    <li>Personal attention for each student</li>
-                    <li>Focus on concept clarity</li>
-                    <li>Regular practice and assignments</li>
-                    <li>Exam preparation guidance</li>
-                    <li>Doubt-clearing sessions</li>
-                    <li>Progress tracking and feedback</li>
-                </ul>
-            </div>
+        </div>
 
-            <!-- Class Details -->
-            <div class="section-header" style="margin-top: 3rem;">
-                <h2>Program Details</h2>
-            </div>
+        <!-- Why Choose Section -->
+        <div class="why-choose">
+            <h3>Our Approach to Tuition Classes</h3>
+            <ul class="features-list">
+                <li>Personal attention for each student</li>
+                <li>Focus on concept clarity</li>
+                <li>Regular practice and assignments</li>
+                <li>Exam preparation guidance</li>
+                <li>Doubt-clearing sessions</li>
+                <li>Progress tracking and feedback</li>
+            </ul>
+        </div>
 
-            <div class="info-grid">
-                <div class="info-card">
-                    <h3>Subjects</h3>
-                    <p class="placeholder">Subjects -  Math, Science & English </p>
+        <!-- Class Details -->
+        <div class="section-header" style="margin-top: 3rem;">
+            <h2>Program Details</h2>
+        </div>
+
+        <div class="info-grid">
+            <div class="info-card">
+                <h3>Subjects</h3>
+                <p class="placeholder">Subjects - Math, Science & English</p>
+            </div>
+            <div class="info-card">
+                <h3>Location</h3>
+                <p class="placeholder">Saoner & Nagpur</p>
+            </div>
+            <div class="info-card">
+                <h3>Mode</h3>
+                <p class="placeholder">[Offline / Online / Home Tutor]</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Testimonials -->
+    <div class="content-section">
+        <div class="testimonials">
+            <h3>Parents Love Our Classes</h3>
+
+            <div class="testimonial-grid">
+                <div class="testimonial-card">
+                    <div class="stars">★★★★★</div>
+                    <p class="testimonial-text">
+                        "<span class="placeholder">My son’s concepts have improved a lot, and he is much more confident in Mathematics and Science now.</span>"
+                    </p>
+                    <div class="testimonial-author"><span class="placeholder">Arjun jape</span></div>
+                    <div class="testimonial-grade">Class 8 Math Parent</div>
                 </div>
-                <div class="info-card">
-                    <h3>Location</h3>
-                    <p class="placeholder">Saoner & Nagpur</p>
+
+                <div class="testimonial-card">
+                    <div class="stars">★★★★★</div>
+                    <p class="testimonial-text">
+                        "<span class="placeholder">Finally found someone who explains concepts clearly. My daughter is confident now!</span>"
+                    </p>
+                    <div class="testimonial-author"><span class="placeholder">Dhruv Singh</span></div>
+                    <div class="testimonial-grade">Class 9 Science Parent</div>
                 </div>
-                <div class="info-card">
-                    <h3>Mode</h3>
-                    <p class="placeholder">[Offline / Online / Home Tutor]</p>
+
+                <div class="testimonial-card">
+                    <div class="stars">★★★★★</div>
+                    <p class="testimonial-text">
+                        "<span class="placeholder">The personalized approach made all the difference. Highly recommended!</span>"
+                    </p>
+                    <div class="testimonial-author"><span class="placeholder">Sandeep Patil</span></div>
+                    <div class="testimonial-grade">Class 10 Board Exam</div>
                 </div>
             </div>
         </div>
+    </div>
 
-        <!-- Testimonials -->
-        <div class="content-section">
-            <div class="testimonials">
-                <h3>Parents Love Our Classes</h3>
-                <div class="testimonial-grid">
-                    <div class="testimonial-card">
-                        <div class="stars">★★★★★</div>
-                        <p class="testimonial-text">
-                            "<span class="placeholder">My son’s concepts have improved a lot, and he is much more confident in Mathematics and Science now.</span>"
-                        </p>
-                        <div class="testimonial-author"><span class="placeholder">Arjun jape</span></div>
-                        <div class="testimonial-grade">Class 8 Math Parent</div>
-                    </div>
-                    <div class="testimonial-card">
-                        <div class="stars">★★★★★</div>
-                        <p class="testimonial-text">
-                            "<span class="placeholder">Finally found someone who explains concepts clearly. My daughter is confident now!</span>"
-                        </p>
-                        <div class="testimonial-author"><span class="placeholder">Dhruv Singh</span></div>
-                        <div class="testimonial-grade">Class 9 Science Parent</div>
-                    </div>
-                    <div class="testimonial-card">
-                        <div class="stars">★★★★★</div>
-                        <p class="testimonial-text">
-                            "<span class="placeholder">The personalized approach made all the difference. Highly recommended!</span>"
-                        </p>
-                        <div class="testimonial-author"><span class="placeholder">Sandeep Patil</span></div>
-                        <div class="testimonial-grade">Class 10 Board Exam</div>
-                    </div>
-                </div>
-            </div>
+    <!-- Contact Section -->
+    <section class="contact-section">
+        <h2>Ready to Enroll?</h2>
+
+        <div class="contact-info">
+            <p><strong>For admission and details, contact:</strong></p>
+            <p style="font-size: 1.4rem; margin: 1rem 0;"><span class="placeholder">+91 7709002380</span></p>
+            <p>Available for tuition classes in <strong>Nagpur</strong></p>
         </div>
-        <!-- Contact Section -->
-        <section class="contact-section">
-            <h2>Ready to Enroll?</h2>
-            <div class="contact-info">
-                <p><strong>For admission and details, contact:</strong></p>
-                <p style="font-size: 1.4rem; margin: 1rem 0;"><span class="placeholder">+91 7709002380</span></p>
-                <p>Available for tuition classes in <strong>Nagpur</strong></p>
-            </div>
-            <button class="btn" onclick="window.location.href='tel:7709002380'">Call Now</button>
-            <button class="btn" onclick="window.location.href='https://wa.me/7709002380'">WhatsApp</button>
-        </section>
 
-        <!-- Footer -->
-        <footer style="background: #0f172a; color: white; padding: 2rem; text-align: center; font-size: 0.9rem;">
-            <p style="margin-bottom: 1rem;">School Tuition Classes for 8th, 9th & 10th Standard Students in Nagpur</p>
-            <p style="color: #94a3b8;">
-                <strong><p>© 2026 Darsh Education Academy. All Rights Reserved.</p></strong>
-            </p>
-        </footer>
+        <button class="btn" onclick="window.location.href='tel:7709002380'">Call Now</button>
+        <button class="btn" onclick="window.location.href='https://wa.me/7709002380'">WhatsApp</button>
+    </section>
+
+    <!-- Footer -->
+    <footer style="background: #0f172a; color: white; padding: 2rem; text-align: center; font-size: 0.9rem;">
+        <p style="margin-bottom: 1rem;">School Tuition Classes for 8th, 9th & 10th Standard Students in Nagpur</p>
+        <p style="color: #94a3b8;">
+            <strong>© 2026 Darsh Education Academy. All Rights Reserved.</strong>
+        </p>
+    </footer>
+
+     <!-- Fee Card Class Selection -->
+<script>
+    const classFees = {
+        "10th Standard": {
+            mathematics: "₹ 8000 / Year",
+            science: "₹ 7000 / Year",
+            english: "₹ 5000 / Year",
+            allSubjects: "₹ 18000 / Year"
+        },
+        "9th Standard": {
+            mathematics: "₹ 7000 / Year",
+            science: "₹ 6000 / Year",
+            english: "₹ 4000 / Year",
+            allSubjects: "₹ 15000 / Year"
+        },
+        "8th Standard": {
+            mathematics: "₹ 6000 / Year",
+            science: "₹ 5000 / Year",
+            english: "₹ 3000 / Year",
+            allSubjects: "₹ 12000 / Year"
+        }
+    };
+
+    function selectFeeClass(className, button) {
+        // Update active tab
+        document.querySelectorAll('.fee-tabs button').forEach(btn => {
+            btn.classList.remove('active');
+        });
+
+        button.classList.add('active');
+
+        // Update class heading
+        document.getElementById('fee-class-title').textContent =
+            className + ' – Live Online';
+
+        // Get fees for selected class
+        const fees = classFees[className];
+
+        // Update individual and combined prices
+        document.getElementById('math-fee').textContent = fees.mathematics;
+        document.getElementById('science-fee').textContent = fees.science;
+        document.getElementById('english-fee').textContent = fees.english;
+        document.getElementById('all-subjects-fee').textContent = fees.allSubjects;
+    }
+</script>
+
 </body>
 </html>
